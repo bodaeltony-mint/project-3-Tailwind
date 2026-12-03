@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/all.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>project-3</title>
+  </head>
+  <body class="bg-slate-950 text-white">
+    <div
+      class="bg-slate-900 border-b border-slate-800 w-full px-4 py-4 xl:px-16 flex justify-between items-center fixed top-0 left-0 z-50"
+    >
+      <h2 class="text-white text-2xl md:text-3xl lg:text-4xl font-bold tracking-wide leading-1 uppercase">
+        nova<span class="bg-linear-to-r from-indigo-500 to-cyan-400 bg-clip-text text-transparent">play</span>
+      </h2>
+      <nav class="hidden md:block">
+        <ul class="flex items-center gap-6 text-sm lg:text-lg font-semibold">
+          <li><a href="" class="text-slate-400 hover:text-cyan-400 transition-all duration-700">Home</a></li>
+          <li>
+            <a href="#services" class="text-slate-400 hover:text-cyan-400 transition-all duration-700"
+              >Services</a
+            >
+          </li>
+          <li>
+            <a href="#team" class="text-slate-400 hover:text-cyan-400 transition-all duration-700"
+              >Our Team</a
+            >
+          </li>
+          <li>
+            <a href="" class="text-slate-400 hover:text-cyan-400 transition-all duration-700">Our Games</a>
+          </li>
+          <li>
+            <a href="#contact" class="text-slate-400 hover:text-cyan-400 transition-all duration-700"
+              >Contact Us</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <button
+        class="bg-indigo-500 text-white text-sm cursor-pointer tracking-wide transition-all duration-700 hover:bg-indigo-600 hover:shadow-md hover:shadow-gray-600 rounded-xl px-3.5 py-2 md:text-base lg:text-xl md:px-4 md:py-3 lg:px-7 lg:py-5"
+      >
+        Start A Project
+      </button>
+    </div>
+    <section class="py-24 w-full">
+      <div class="container flex flex-col lg:flex-row gap-6 mx-auto px-4">
+        <div class="space-y-6 lg:max-w-1/2 pt-7">
+          <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
+            We Build Immersive
+            <span class="bg-linear-to-r from-indigo-500 to-cyan-400 bg-clip-text text-transparent"
+              >Worlds</span
+            >
+            for Next-Gen Players
+          </h1>
+          <p class="text-base md:text-lg text-slate-400 leading-relaxed">
+            NovaPlay Studio crafts high-performance PC, console, and mobile games with rich worlds, responsive
+            gameplay, and memorable stories.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <div class="flex items-center gap-2">
+              <div
+                class="bg-slate-900 border border-cyan-400/30 size-6 rounded-full grid place-content-center"
+              >
+                <i class="fas fa-check text-cyan-400 text-xs"></i>
+              </div>
+              <span class="text-sm text-slate-400">8+ Years in Game Dev</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div
+                class="bg-slate-900 border border-cyan-400/30 size-6 rounded-full grid place-content-center"
+              >
+                <i class="fas fa-check text-cyan-400 text-xs"></i>
+              </div>
+              <span class="text-sm text-slate-400">+25 Published Titles</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div
+                class="bg-slate-900 border border-cyan-400/30 size-6 rounded-full grid place-content-center"
+              >
+                <i class="fas fa-check text-cyan-400 text-xs"></i>
+              </div>
+              <span class="text-sm text-slate-400">Unity & Unreal Experts</span>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <button
+              class="bg-indigo-600 hover:bg-indigo-500 cursor-pointer text-white px-6 py-3 rounded-xl font-semibold transition-all duration-500 hover:shadow-sm hover:shadow-amber-50"
+            >
+              Explore Our Games
+            </button>
+            <button
+              class="border-3 border-slate-800 hover:bg-slate-900 cursor-pointer text-white px-6 py-3 rounded-xl font-semibold transition-all duration-500 hover:shadow-sm hover:shadow-amber-50"
+            >
+              Watch Showreel
+            </button>
+          </div>
+        </div>
+        <div class="relative w-full pt-15">
+          <div class="w-full h-64 md:h-80 lg:h-96 rounded-2xl border border-slate-800 overflow-hidden">
+            <img
+              src="images/Untitled design.png"
+              alt="NovaPlay Studio 3D Game World"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <div
+            class="w-fit absolute left-4 -bottom-10 lg:bottom-30 xl:-bottom-10 shadow-lg shadow-slate-800/90 bg-slate-900 border border-slate-800 p-4 rounded-xl flex items-center gap-5"
+          >
+            <div class="w-11 h-11 rounded-full bg-cyan-400/15 flex items-center justify-center shrink-0">
+              <i class="fa fa-users text-cyan-400 text-lg"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-xs text-slate-400 whitespace-nowrap">Active Players </span
+              ><span class="text-lg font-bold text-white leading-tight">+2M</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="services" class="py-20 w-full">
+      <h2 class="text-white text-3xl md:text-4xl font-bold text-center w-3/5 mx-auto pb-2">
+        Our Game Dev Services
+      </h2>
+      <p class="text-slate-400 text-center w-4/5 max-w-2xl mx-auto">
+        End-to-end game development solutions from initial concept to global launch.
+      </p>
+      <div class="w-20 h-1 bg-linear-to-r from-indigo-500 to-cyan-400 mx-auto rounded-full mt-4"></div>
+      <div class="container mx-auto px-4 flex flex-wrap justify-center items-stretch gap-6 mt-12">
+        <div
+          class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] space-y-6 bg-slate-900 border border-slate-800 hover:border-blue-500 hover:shadow-xl hover:shadow-slate-800 hover:-translate-y-1 hover:scale-[1.02] p-8 rounded-2xl transition-all duration-500 group"
+        >
+          <div
+            class="size-16 bg-blue-500/10 group-hover:bg-blue-500 grid place-content-center rounded-2xl transition-all duration-500"
+          >
+            <i
+              class="fas fa-gamepad text-3xl text-blue-500 group-hover:text-white transition-colors duration-500"
+            ></i>
+          </div>
+          <h3 class="text-2xl font-bold text-white tracking-wide">Game Design & Prototyping</h3>
+          <p class="text-slate-400 leading-7">
+            We turn raw ideas into playable mechanics, engaging levels, and balanced game loops.
+          </p>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            <li class="flex flex-row gap-2.5 items-center">
+              <i class="fas fa-check text-cyan-400 text-xs"></i>
+              <span>Core Gameplay Mechanics</span>
+            </li>
+            <li class="flex flex-row gap-2.5 items-center">
+              <i class="fas fa-check text-cyan-400 text-xs"></i>
+              <span>Level & World Design</span>
+            </li>
+            <li class="flex flex-row gap-2.5 items-center">
+              <i class="fas fa-check text-cyan-400 text-xs"></i>
+              <span>Playable Prototypes</span>
+            </li>
+          </ul>
+        </div>
+        <div
+          class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] space-y-6 bg-slate-900 border border-slate-800 hover:border-cyan-400 hover:shadow-xl hover:shadow-slate-800 hover:-translate-y-1 hover:scale-[1.02] p-8 rounded-2xl transition-all duration-500 group"
+        >
+          <div
+            class="size-16 bg-cyan-400/10 group-hover:bg-cyan-400 grid place-content-center rounded-2xl transition-all duration-500"
+          >
+            <i
+              class="fas fa-cube text-3xl text-cyan-400 group-hover:text-white transition-colors duration-500"
+            ></i>
+          </div>
+          <h3 class="text-2xl font-bold text-white tracking-wide">3D Art & Animation</h3>
+          <p class="text-slate-400 leading-7">
+            High-quality 3D characters, environments, and fluid animations optimized for real-time engines.
+          </p>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            <li class="flex flex-row gap-2.5 items-center">
+              <i class="fas fa-check text-cyan-400 text-xs"></i>
+              <span>Character Modeling</span>
+            </li>
+            <li class="flex flex-row gap-2.5 items-center">
+              <i class="fas fa-check text-cyan-400 text-xs"></i>
+              <span>Environment Art</span>
+            </li>
+            <li class="flex flex-row gap-2.5 items-center">
+              <i class="fas fa-check text-cyan-400 text-xs"></i>
+              <span>Rigging & VFX</span>
+            </li>
+          </ul>
+        </div>
+        <div
+          class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] space-y-6 bg-slate-900 border border-slate-800 hover:border-indigo-500 hover:shadow-xl hover:shadow-slate-800 hover:-translate-y-1 hover:scale-[1.02] p-8 rounded-2xl transition-all duration-500 group"
+        >
+          <div
+            class="size-16 bg-indigo-500/10 group-hover:bg-indigo-500 grid place-content-center rounded-2xl transition-all duration-500"
+          >
+            <i
+              class="fas fa-code text-3xl text-indigo-500 group-hover:text-white transition-colors duration-500"
+            ></i>
+          </div>
+          <h3 class="text-2xl font-bold text-white tracking-wide">Cross-Platform Development</h3>
+          <p class="text-slate-400 leading-7">
+            Full-cycle Unity and Unreal Engine development for PC, consoles, and mobile devices.
+          </p>
+          <ul class="space-y-3 text-slate-300 text-sm">
+            <li class="flex flex-row gap-2.5 items-center">
+              <i class="fas fa-check text-cyan-400 text-xs"></i>
+              <span>Unity & Unreal Engine</span>
+            </li>
+            <li class="flex flex-row gap-2.5 items-center">
+              <i class="fas fa-check text-cyan-400 text-xs"></i>
+              <span>60+ FPS Optimization</span>
+            </li>
+            <li class="flex flex-row gap-2.5 items-center">
+              <i class="fas fa-check text-cyan-400 text-xs"></i>
+              <span>Multiplayer Integration</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="relative py-20 min-h-64 w-full overflow-hidden">
+      <img
+        src="images/AaI9l82disznr8GnZr-xTA-AaI9l82dA0G8mV4TC4yEFQ.jpg"
+        alt="Stats background"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-slate-950/35"></div>
+      <div class="container mx-auto px-4 relative z-10">
+        <div
+          class="flex flex-col flex-wrap justify-around gap-8 items-center md:flex-row md:gap-10 text-center"
+        >
+          <div>
+            <div class="text-4xl md:text-6xl font-bold text-cyan-300 mb-2">+2M</div>
+            <div class="text-slate-200 text-base md:text-lg">Active Players</div>
+          </div>
+          <div>
+            <div class="text-4xl md:text-6xl font-bold text-cyan-300 mb-2">+25</div>
+            <div class="text-slate-200 text-base md:text-lg">Published Games</div>
+          </div>
+          <div>
+            <div class="text-4xl md:text-6xl font-bold text-cyan-300 mb-2">60+ FPS</div>
+            <div class="text-slate-200 text-base md:text-lg">Performance Standard</div>
+          </div>
+          <div>
+            <div class="text-4xl md:text-6xl font-bold text-cyan-300 mb-2">8+</div>
+            <div class="text-slate-200 text-base md:text-lg">Years in Game Dev</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="team" class="py-22 w-full">
+      <h2 class="text-white text-3xl md:text-4xl font-bold text-center w-3/5 mx-auto pb-2">Meet Our Team</h2>
+      <p class="text-slate-400 text-center w-4/5 max-w-2xl mx-auto">
+        Passionate developers, artists, and designers building unforgettable gaming experiences.
+      </p>
+      <div class="w-20 h-1 mb-9 bg-linear-to-r from-indigo-500 to-cyan-400 mx-auto rounded-full mt-4"></div>
+      <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Card 1 -->
+        <div
+          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-indigo-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-500/20 overflow-hidden group transition-all duration-500"
+        >
+          <div class="relative w-full h-80 rounded-t-2xl overflow-hidden">
+            <div class="relative w-full h-full rounded-t-2xl overflow-hidden">
+              <img
+                src="images/team-1.jpg"
+                alt="Team 1"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
+              />
+            </div>
+            <div
+              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-500"
+            >
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+          <div class="p-6 text-center">
+            <h3 class="text-xl font-bold text-white mb-1">Alex Mercer</h3>
+            <p class="text-cyan-400 text-sm font-medium mb-3">Lead Game Designer</p>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              10+ years crafting immersive combat systems and narrative-driven game worlds.
+            </p>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div
+          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-cyan-400 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-400/20 overflow-hidden group transition-all duration-500"
+        >
+          <div class="relative w-full h-80 rounded-t-2xl overflow-hidden">
+            <div class="relative w-full h-full rounded-t-2xl overflow-hidden">
+              <img
+                src="images/team-2.jpg"
+                alt="Team 2"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
+              />
+            </div>
+            <div
+              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-500"
+            >
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-cyan-500 transition-all duration-500"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-cyan-500 transition-all duration-500"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-cyan-500 transition-all duration-500"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+          <div class="p-6 text-center">
+            <h3 class="text-xl font-bold text-white mb-1">Sarah Chen</h3>
+            <p class="text-cyan-400 text-sm font-medium mb-3">3D Environment Lead</p>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Specializes in stylized worlds, real-time lighting, and Unreal Engine 5 art pipelines.
+            </p>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div
+          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-blue-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-500/20 overflow-hidden group transition-all duration-500"
+        >
+          <div class="relative w-full h-80 rounded-t-2xl overflow-hidden">
+            <div class="relative w-full h-full rounded-t-2xl overflow-hidden">
+              <img
+                src="images/team-3.jpg"
+                alt="Team 3"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
+              />
+            </div>
+            <div
+              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-500"
+            >
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-blue-600 transition-all duration-500"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-blue-600 transition-all duration-500"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-blue-600 transition-all duration-500"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+          <div class="p-6 text-center">
+            <h3 class="text-xl font-bold text-white mb-1">Marcus Vance</h3>
+            <p class="text-cyan-400 text-sm font-medium mb-3">Senior Gameplay Programmer</p>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Architect behind high-FPS combat mechanics, AI behaviors, and multiplayer sync.
+            </p>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div
+          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-indigo-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-500/20 overflow-hidden group transition-all duration-500"
+        >
+          <div class="relative w-full h-80 rounded-t-2xl overflow-hidden">
+            <div class="relative w-full h-full rounded-t-2xl overflow-hidden">
+              <img
+                src="images/team-4.jpg"
+                alt="Team 4"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
+              />
+            </div>
+            <div
+              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-500"
+            >
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                href=""
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+          <div class="p-6 text-center">
+            <h3 class="text-xl font-bold text-white mb-1">David Kael</h3>
+            <p class="text-cyan-400 text-sm font-medium mb-3">Technical Director</p>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Ensures rock-solid performance across PC, console, and mobile platforms.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer id="contact" class="pt-20 pb-10 w-full bg-slate-900/50 border-t border-slate-800">
+      <div class="container mx-auto px-4">
+        <h2 class="text-white text-3xl md:text-4xl font-bold text-center w-3/5 mx-auto pb-2">Get In Touch</h2>
+        <p class="text-slate-400 text-center w-4/5 max-w-2xl mx-auto">
+          Have a game idea or looking for a development partner? Let's build something extraordinary together.
+        </p>
+        <div class="w-20 h-1 bg-linear-to-r from-indigo-500 to-cyan-400 mx-auto rounded-full mt-4"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 mt-14 items-start">
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+            <h3 class="text-2xl font-bold text-white mb-6">Send Us a Message</h3>
+            <form class="flex flex-col gap-4">
+              <input
+                type="text"
+                placeholder="Full Name"
+                class="w-full bg-slate-950 border border-slate-800 focus:border-indigo-500 focus:outline-none rounded-xl px-4 py-3 text-white placeholder-slate-500 transition-colors duration-300"
+              />
+              <input
+                type="email"
+                placeholder="Email Address"
+                class="w-full bg-slate-950 border border-slate-800 focus:border-indigo-500 focus:outline-none rounded-xl px-4 py-3 text-white placeholder-slate-500 transition-colors duration-300"
+              />
+              <textarea
+                rows="4"
+                placeholder="Your message..."
+                class="w-full bg-slate-950 border border-slate-800 focus:border-indigo-500 focus:outline-none rounded-xl px-4 py-3 text-white placeholder-slate-500 resize-none transition-colors duration-300"
+              ></textarea>
+              <button
+                type="submit"
+                class="w-full bg-linear-to-r from-indigo-600 to-cyan-500 hover:from-indigo-500 hover:to-cyan-400 text-white font-semibold py-3.5 rounded-xl shadow-lg shadow-indigo-500/40 transition-all duration-300 cursor-pointer"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <div class="flex flex-col justify-between gap-8 lg:pl-4">
+            <div class="space-y-4">
+              <a href="#" class="text-2xl font-bold text-white tracking-wider inline-flex items-center gap-2">
+                <span class="text-cyan-400"><i class="fas fa-gamepad"></i></span>
+                <span>NovaPlay <span class="text-indigo-400">Studio</span></span>
+              </a>
+              <p class="text-slate-400 leading-7">
+                An independent game development studio dedicated to crafting high-performance, visually
+                striking games across PC, consoles, and mobile platforms.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-center gap-4">
+                <div
+                  class="size-12 rounded-xl bg-indigo-500/10 border border-slate-800 grid place-content-center text-indigo-400"
+                >
+                  <i class="fas fa-envelope text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-xs text-slate-400">Email Us</p>
+                  <p class="text-white font-medium">hello@novaplaystudio.com</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-4">
+                <div
+                  class="size-12 rounded-xl bg-cyan-400/10 border border-slate-800 grid place-content-center text-cyan-400"
+                >
+                  <i class="fas fa-location-dot text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-xs text-slate-400">Studio Location</p>
+                  <p class="text-white font-medium">Cairo, Egypt — Remote Worldwide</p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <p class="text-sm text-slate-400 mb-3">Follow Our Journey</p>
+              <div class="flex items-center gap-3">
+                <a
+                  href="#"
+                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500 hover:bg-indigo-600 text-slate-300 hover:text-white grid place-content-center transition-all duration-300"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a
+                  href="#"
+                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-cyan-400 hover:bg-cyan-500 text-slate-300 hover:text-white grid place-content-center transition-all duration-300"
+                >
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a
+                  href="#"
+                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500 hover:bg-blue-600 text-slate-300 hover:text-white grid place-content-center transition-all duration-300"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a
+                  href="#"
+                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500 hover:bg-indigo-600 text-slate-300 hover:text-white grid place-content-center transition-all duration-300"
+                >
+                  <i class="fab fa-discord"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-slate-800 mt-14 pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-400"
+        >
+          <p>&copy; 2026 NovaPlay Studio. All rights reserved.</p>
+          <div class="flex items-center gap-6">
+            <a href="#" class="hover:text-cyan-400 transition-colors duration-300">Privacy Policy</a>
+            <a href="#" class="hover:text-cyan-400 transition-colors duration-300">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
