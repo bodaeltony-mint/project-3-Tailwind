@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,34 +16,51 @@
       </h2>
       <nav class="hidden md:block">
         <ul class="flex items-center gap-6 text-sm lg:text-lg font-semibold">
-          <li><a href="" class="text-slate-400 hover:text-cyan-400 transition-all duration-700">Home</a></li>
           <li>
-            <a href="#services" class="text-slate-400 hover:text-cyan-400 transition-all duration-700"
+            <a
+              href="#home"
+              class="text-slate-400 hover:text-cyan-400 active:text-cyan-400 transition-all duration-700"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="#services"
+              class="text-slate-400 hover:text-cyan-400 active:text-cyan-400 transition-all duration-700"
               >Services</a
             >
           </li>
           <li>
-            <a href="#team" class="text-slate-400 hover:text-cyan-400 transition-all duration-700"
+            <a
+              href="#team"
+              class="text-slate-400 hover:text-cyan-400 active:text-cyan-400 transition-all duration-700"
               >Our Team</a
             >
           </li>
           <li>
-            <a href="" class="text-slate-400 hover:text-cyan-400 transition-all duration-700">Our Games</a>
+            <a
+              href="#stats"
+              class="text-slate-400 hover:text-cyan-400 active:text-cyan-400 transition-all duration-700"
+              >Our Games</a
+            >
           </li>
           <li>
-            <a href="#contact" class="text-slate-400 hover:text-cyan-400 transition-all duration-700"
+            <a
+              href="#contact"
+              class="text-slate-400 hover:text-cyan-400 active:text-cyan-400 transition-all duration-700"
               >Contact Us</a
             >
           </li>
         </ul>
       </nav>
       <button
-        class="bg-indigo-500 text-white text-sm cursor-pointer tracking-wide transition-all duration-700 hover:bg-indigo-600 hover:shadow-md hover:shadow-gray-600 rounded-xl px-3.5 py-2 md:text-base lg:text-xl md:px-4 md:py-3 lg:px-7 lg:py-5"
+        type="button"
+        class="bg-indigo-500 text-white text-sm cursor-pointer tracking-wide transition-all duration-700 hover:bg-indigo-600 active:bg-indigo-600 hover:shadow-md active:shadow-md hover:shadow-gray-600 active:shadow-gray-600 active:scale-95 rounded-xl px-3.5 py-2 md:text-base lg:text-xl md:px-4 md:py-3 lg:px-7 lg:py-5"
       >
         Start A Project
       </button>
     </div>
-    <section class="py-24 w-full">
+    <section id="home" class="py-24 w-full">
       <div class="container flex flex-col lg:flex-row gap-6 mx-auto px-4">
         <div class="space-y-6 lg:max-w-1/2 pt-7">
           <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
@@ -85,12 +102,14 @@
           </div>
           <div class="flex flex-wrap gap-3">
             <button
-              class="bg-indigo-600 hover:bg-indigo-500 cursor-pointer text-white px-6 py-3 rounded-xl font-semibold transition-all duration-500 hover:shadow-sm hover:shadow-amber-50"
+              type="button"
+              class="bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-500 cursor-pointer text-white px-6 py-3 rounded-xl font-semibold transition-all duration-500 hover:shadow-sm active:shadow-sm hover:shadow-amber-50 active:shadow-amber-50 active:scale-95"
             >
               Explore Our Games
             </button>
             <button
-              class="border-3 border-slate-800 hover:bg-slate-900 cursor-pointer text-white px-6 py-3 rounded-xl font-semibold transition-all duration-500 hover:shadow-sm hover:shadow-amber-50"
+              type="button"
+              class="border-2 border-slate-800 hover:bg-slate-900 active:bg-slate-900 hover:border-indigo-500 active:border-indigo-500 cursor-pointer text-white px-6 py-3 rounded-xl font-semibold transition-all duration-500 hover:shadow-sm active:shadow-sm hover:shadow-amber-50 active:shadow-amber-50 active:scale-95"
             >
               Watch Showreel
             </button>
@@ -128,13 +147,14 @@
       <div class="w-20 h-1 bg-linear-to-r from-indigo-500 to-cyan-400 mx-auto rounded-full mt-4"></div>
       <div class="container mx-auto px-4 flex flex-wrap justify-center items-stretch gap-6 mt-12">
         <div
-          class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] space-y-6 bg-slate-900 border border-slate-800 hover:border-blue-500 hover:shadow-xl hover:shadow-slate-800 hover:-translate-y-1 hover:scale-[1.02] p-8 rounded-2xl transition-all duration-500 group"
+          tabindex="0"
+          class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] space-y-6 bg-slate-900 border border-slate-800 hover:border-blue-500 active:border-blue-500 focus:border-blue-500 hover:shadow-xl active:shadow-xl focus:shadow-xl hover:shadow-slate-800 active:shadow-slate-800 focus:shadow-slate-800 hover:-translate-y-1 active:-translate-y-1 focus:-translate-y-1 hover:scale-[1.02] active:scale-[1.02] focus:scale-[1.02] focus:outline-none p-8 rounded-2xl transition-all duration-500 group cursor-pointer"
         >
           <div
-            class="size-16 bg-blue-500/10 group-hover:bg-blue-500 grid place-content-center rounded-2xl transition-all duration-500"
+            class="size-16 bg-blue-500/10 group-hover:bg-blue-500 group-active:bg-blue-500 group-focus:bg-blue-500 grid place-content-center rounded-2xl transition-all duration-500"
           >
             <i
-              class="fas fa-gamepad text-3xl text-blue-500 group-hover:text-white transition-colors duration-500"
+              class="fas fa-gamepad text-3xl text-blue-500 group-hover:text-white group-active:text-white group-focus:text-white transition-colors duration-500"
             ></i>
           </div>
           <h3 class="text-2xl font-bold text-white tracking-wide">Game Design & Prototyping</h3>
@@ -157,13 +177,14 @@
           </ul>
         </div>
         <div
-          class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] space-y-6 bg-slate-900 border border-slate-800 hover:border-cyan-400 hover:shadow-xl hover:shadow-slate-800 hover:-translate-y-1 hover:scale-[1.02] p-8 rounded-2xl transition-all duration-500 group"
+          tabindex="0"
+          class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] space-y-6 bg-slate-900 border border-slate-800 hover:border-cyan-400 active:border-cyan-400 focus:border-cyan-400 hover:shadow-xl active:shadow-xl focus:shadow-xl hover:shadow-slate-800 active:shadow-slate-800 focus:shadow-slate-800 hover:-translate-y-1 active:-translate-y-1 focus:-translate-y-1 hover:scale-[1.02] active:scale-[1.02] focus:scale-[1.02] focus:outline-none p-8 rounded-2xl transition-all duration-500 group cursor-pointer"
         >
           <div
-            class="size-16 bg-cyan-400/10 group-hover:bg-cyan-400 grid place-content-center rounded-2xl transition-all duration-500"
+            class="size-16 bg-cyan-400/10 group-hover:bg-cyan-400 group-active:bg-cyan-400 group-focus:bg-cyan-400 grid place-content-center rounded-2xl transition-all duration-500"
           >
             <i
-              class="fas fa-cube text-3xl text-cyan-400 group-hover:text-white transition-colors duration-500"
+              class="fas fa-cube text-3xl text-cyan-400 group-hover:text-white group-active:text-white group-focus:text-white transition-colors duration-500"
             ></i>
           </div>
           <h3 class="text-2xl font-bold text-white tracking-wide">3D Art & Animation</h3>
@@ -186,13 +207,14 @@
           </ul>
         </div>
         <div
-          class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] space-y-6 bg-slate-900 border border-slate-800 hover:border-indigo-500 hover:shadow-xl hover:shadow-slate-800 hover:-translate-y-1 hover:scale-[1.02] p-8 rounded-2xl transition-all duration-500 group"
+          tabindex="0"
+          class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] space-y-6 bg-slate-900 border border-slate-800 hover:border-indigo-500 active:border-indigo-500 focus:border-indigo-500 hover:shadow-xl active:shadow-xl focus:shadow-xl hover:shadow-slate-800 active:shadow-slate-800 focus:shadow-slate-800 hover:-translate-y-1 active:-translate-y-1 focus:-translate-y-1 hover:scale-[1.02] active:scale-[1.02] focus:scale-[1.02] focus:outline-none p-8 rounded-2xl transition-all duration-500 group cursor-pointer"
         >
           <div
-            class="size-16 bg-indigo-500/10 group-hover:bg-indigo-500 grid place-content-center rounded-2xl transition-all duration-500"
+            class="size-16 bg-indigo-500/10 group-hover:bg-indigo-500 group-active:bg-indigo-500 group-focus:bg-indigo-500 grid place-content-center rounded-2xl transition-all duration-500"
           >
             <i
-              class="fas fa-code text-3xl text-indigo-500 group-hover:text-white transition-colors duration-500"
+              class="fas fa-code text-3xl text-indigo-500 group-hover:text-white group-active:text-white group-focus:text-white transition-colors duration-500"
             ></i>
           </div>
           <h3 class="text-2xl font-bold text-white tracking-wide">Cross-Platform Development</h3>
@@ -216,7 +238,7 @@
         </div>
       </div>
     </section>
-    <section class="relative py-20 min-h-64 w-full overflow-hidden">
+    <section id="stats" class="relative py-20 min-h-64 w-full overflow-hidden">
       <img
         src="images/AaI9l82disznr8GnZr-xTA-AaI9l82dA0G8mV4TC4yEFQ.jpg"
         alt="Stats background"
@@ -255,32 +277,33 @@
       <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         <!-- Card 1 -->
         <div
-          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-indigo-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-500/20 overflow-hidden group transition-all duration-500"
+          tabindex="0"
+          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-indigo-500 active:border-indigo-500 focus-within:border-indigo-500 hover:-translate-y-1 active:-translate-y-1 focus-within:-translate-y-1 hover:shadow-xl active:shadow-xl focus-within:shadow-xl hover:shadow-indigo-500/20 active:shadow-indigo-500/20 focus-within:shadow-indigo-500/20 focus:outline-none overflow-hidden group transition-all duration-500 cursor-pointer"
         >
           <div class="relative w-full h-80 rounded-t-2xl overflow-hidden">
             <div class="relative w-full h-full rounded-t-2xl overflow-hidden">
               <img
                 src="images/team-1.jpg"
                 alt="Team 1"
-                class="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
+                class="w-full h-full object-cover object-top group-hover:scale-105 group-active:scale-105 group-focus-within:scale-105 transition-all duration-500"
               />
             </div>
             <div
-              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-500"
+              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 group-active:opacity-100 group-focus-within:opacity-100 pointer-events-none group-hover:pointer-events-auto group-active:pointer-events-auto group-focus-within:pointer-events-auto transition-all duration-500"
             >
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 active:bg-indigo-600 transition-all duration-500"
                 ><i class="fab fa-facebook-f"></i
               ></a>
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 active:bg-indigo-600 transition-all duration-500"
                 ><i class="fab fa-twitter"></i
               ></a>
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 active:bg-indigo-600 transition-all duration-500"
                 ><i class="fab fa-linkedin-in"></i
               ></a>
             </div>
@@ -295,32 +318,33 @@
         </div>
         <!-- Card 2 -->
         <div
-          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-cyan-400 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-400/20 overflow-hidden group transition-all duration-500"
+          tabindex="0"
+          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-cyan-400 active:border-cyan-400 focus-within:border-cyan-400 hover:-translate-y-1 active:-translate-y-1 focus-within:-translate-y-1 hover:shadow-xl active:shadow-xl focus-within:shadow-xl hover:shadow-cyan-400/20 active:shadow-cyan-400/20 focus-within:shadow-cyan-400/20 focus:outline-none overflow-hidden group transition-all duration-500 cursor-pointer"
         >
           <div class="relative w-full h-80 rounded-t-2xl overflow-hidden">
             <div class="relative w-full h-full rounded-t-2xl overflow-hidden">
               <img
                 src="images/team-2.jpg"
                 alt="Team 2"
-                class="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
+                class="w-full h-full object-cover object-top group-hover:scale-105 group-active:scale-105 group-focus-within:scale-105 transition-all duration-500"
               />
             </div>
             <div
-              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-500"
+              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 group-active:opacity-100 group-focus-within:opacity-100 pointer-events-none group-hover:pointer-events-auto group-active:pointer-events-auto group-focus-within:pointer-events-auto transition-all duration-500"
             >
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-cyan-500 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-cyan-500 active:bg-cyan-500 transition-all duration-500"
                 ><i class="fab fa-facebook-f"></i
               ></a>
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-cyan-500 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-cyan-500 active:bg-cyan-500 transition-all duration-500"
                 ><i class="fab fa-twitter"></i
               ></a>
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-cyan-500 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-cyan-500 active:bg-cyan-500 transition-all duration-500"
                 ><i class="fab fa-linkedin-in"></i
               ></a>
             </div>
@@ -335,32 +359,33 @@
         </div>
         <!-- Card 3 -->
         <div
-          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-blue-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-500/20 overflow-hidden group transition-all duration-500"
+          tabindex="0"
+          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-blue-500 active:border-blue-500 focus-within:border-blue-500 hover:-translate-y-1 active:-translate-y-1 focus-within:-translate-y-1 hover:shadow-xl active:shadow-xl focus-within:shadow-xl hover:shadow-blue-500/20 active:shadow-blue-500/20 focus-within:shadow-blue-500/20 focus:outline-none overflow-hidden group transition-all duration-500 cursor-pointer"
         >
           <div class="relative w-full h-80 rounded-t-2xl overflow-hidden">
             <div class="relative w-full h-full rounded-t-2xl overflow-hidden">
               <img
                 src="images/team-3.jpg"
                 alt="Team 3"
-                class="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
+                class="w-full h-full object-cover object-top group-hover:scale-105 group-active:scale-105 group-focus-within:scale-105 transition-all duration-500"
               />
             </div>
             <div
-              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-500"
+              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 group-active:opacity-100 group-focus-within:opacity-100 pointer-events-none group-hover:pointer-events-auto group-active:pointer-events-auto group-focus-within:pointer-events-auto transition-all duration-500"
             >
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-blue-600 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-blue-600 active:bg-blue-600 transition-all duration-500"
                 ><i class="fab fa-facebook-f"></i
               ></a>
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-blue-600 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-blue-600 active:bg-blue-600 transition-all duration-500"
                 ><i class="fab fa-twitter"></i
               ></a>
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-blue-600 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-blue-600 active:bg-blue-600 transition-all duration-500"
                 ><i class="fab fa-linkedin-in"></i
               ></a>
             </div>
@@ -375,32 +400,33 @@
         </div>
         <!-- Card 4 -->
         <div
-          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-indigo-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-500/20 overflow-hidden group transition-all duration-500"
+          tabindex="0"
+          class="w-full rounded-2xl bg-slate-900 border-2 border-slate-800 hover:border-indigo-500 active:border-indigo-500 focus-within:border-indigo-500 hover:-translate-y-1 active:-translate-y-1 focus-within:-translate-y-1 hover:shadow-xl active:shadow-xl focus-within:shadow-xl hover:shadow-indigo-500/20 active:shadow-indigo-500/20 focus-within:shadow-indigo-500/20 focus:outline-none overflow-hidden group transition-all duration-500 cursor-pointer"
         >
           <div class="relative w-full h-80 rounded-t-2xl overflow-hidden">
             <div class="relative w-full h-full rounded-t-2xl overflow-hidden">
               <img
                 src="images/team-4.jpg"
                 alt="Team 4"
-                class="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
+                class="w-full h-full object-cover object-top group-hover:scale-105 group-active:scale-105 group-focus-within:scale-105 transition-all duration-500"
               />
             </div>
             <div
-              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-500"
+              class="absolute inset-0 bg-slate-950/60 flex flex-row justify-center items-center gap-6 opacity-0 group-hover:opacity-100 group-active:opacity-100 group-focus-within:opacity-100 pointer-events-none group-hover:pointer-events-auto group-active:pointer-events-auto group-focus-within:pointer-events-auto transition-all duration-500"
             >
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 active:bg-indigo-600 transition-all duration-500"
                 ><i class="fab fa-facebook-f"></i
               ></a>
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 active:bg-indigo-600 transition-all duration-500"
                 ><i class="fab fa-twitter"></i
               ></a>
               <a
-                href=""
-                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 transition-all duration-500"
+                href="#team"
+                class="grid place-content-center size-15 rounded-full bg-slate-950/90 text-2xl text-white hover:bg-indigo-600 active:bg-indigo-600 transition-all duration-500"
                 ><i class="fab fa-linkedin-in"></i
               ></a>
             </div>
@@ -444,7 +470,7 @@
               ></textarea>
               <button
                 type="submit"
-                class="w-full bg-linear-to-r from-indigo-600 to-cyan-500 hover:from-indigo-500 hover:to-cyan-400 text-white font-semibold py-3.5 rounded-xl shadow-lg shadow-indigo-500/40 transition-all duration-300 cursor-pointer"
+                class="w-full bg-linear-to-r from-indigo-600 to-cyan-500 hover:from-indigo-500 hover:to-cyan-400 active:from-indigo-500 active:to-cyan-400 active:scale-[0.99] text-white font-semibold py-3.5 rounded-xl shadow-lg shadow-indigo-500/40 transition-all duration-300 cursor-pointer"
               >
                 Send Message
               </button>
@@ -453,7 +479,10 @@
 
           <div class="flex flex-col justify-between gap-8 lg:pl-4">
             <div class="space-y-4">
-              <a href="#" class="text-2xl font-bold text-white tracking-wider inline-flex items-center gap-2">
+              <a
+                href="#home"
+                class="text-2xl font-bold text-white tracking-wider inline-flex items-center gap-2"
+              >
                 <span class="text-cyan-400"><i class="fas fa-gamepad"></i></span>
                 <span>NovaPlay <span class="text-indigo-400">Studio</span></span>
               </a>
@@ -493,26 +522,26 @@
               <p class="text-sm text-slate-400 mb-3">Follow Our Journey</p>
               <div class="flex items-center gap-3">
                 <a
-                  href="#"
-                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500 hover:bg-indigo-600 text-slate-300 hover:text-white grid place-content-center transition-all duration-300"
+                  href="#contact"
+                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500 active:border-indigo-500 hover:bg-indigo-600 active:bg-indigo-600 text-slate-300 hover:text-white active:text-white grid place-content-center transition-all duration-300"
                 >
                   <i class="fab fa-facebook-f"></i>
                 </a>
                 <a
-                  href="#"
-                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-cyan-400 hover:bg-cyan-500 text-slate-300 hover:text-white grid place-content-center transition-all duration-300"
+                  href="#contact"
+                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-cyan-400 active:border-cyan-400 hover:bg-cyan-500 active:bg-cyan-500 text-slate-300 hover:text-white active:text-white grid place-content-center transition-all duration-300"
                 >
                   <i class="fab fa-twitter"></i>
                 </a>
                 <a
-                  href="#"
-                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500 hover:bg-blue-600 text-slate-300 hover:text-white grid place-content-center transition-all duration-300"
+                  href="#contact"
+                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500 active:border-blue-500 hover:bg-blue-600 active:bg-blue-600 text-slate-300 hover:text-white active:text-white grid place-content-center transition-all duration-300"
                 >
                   <i class="fab fa-linkedin-in"></i>
                 </a>
                 <a
-                  href="#"
-                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500 hover:bg-indigo-600 text-slate-300 hover:text-white grid place-content-center transition-all duration-300"
+                  href="#contact"
+                  class="size-11 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500 active:border-indigo-500 hover:bg-indigo-600 active:bg-indigo-600 text-slate-300 hover:text-white active:text-white grid place-content-center transition-all duration-300"
                 >
                   <i class="fab fa-discord"></i>
                 </a>
@@ -526,8 +555,12 @@
         >
           <p>&copy; 2026 NovaPlay Studio. All rights reserved.</p>
           <div class="flex items-center gap-6">
-            <a href="#" class="hover:text-cyan-400 transition-colors duration-300">Privacy Policy</a>
-            <a href="#" class="hover:text-cyan-400 transition-colors duration-300">Terms of Service</a>
+            <a href="#contact" class="hover:text-cyan-400 active:text-cyan-400 transition-colors duration-300"
+              >Privacy Policy</a
+            >
+            <a href="#contact" class="hover:text-cyan-400 active:text-cyan-400 transition-colors duration-300"
+              >Terms of Service</a
+            >
           </div>
         </div>
       </div>
